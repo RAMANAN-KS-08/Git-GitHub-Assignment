@@ -15,3 +15,5 @@ the fundamentals of Git and GitHub.
 - Git Diff
 - GitHub Repository
 - Git Push
+
+I am learning Git and GitHub using VS Code.
